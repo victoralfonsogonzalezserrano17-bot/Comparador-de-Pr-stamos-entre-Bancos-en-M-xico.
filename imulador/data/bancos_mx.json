@@ -1,0 +1,90 @@
+[
+  {
+    "id": "bbva",
+    "nombre": "BBVA",
+    "tipo": "Banca tradicional",
+    "tasa_captacion": 4.5,
+    "tasa_credito": 28,
+    "comision_apertura_pct": 1.5,
+    "apetito_riesgo": "bajo",
+    "tiempo_aprobacion": "3-5 días hábiles",
+    "requisito_principal": "Buen historial en buró de crédito"
+  },
+  {
+    "id": "banorte",
+    "nombre": "Banorte",
+    "tipo": "Banca tradicional",
+    "tasa_captacion": 5.0,
+    "tasa_credito": 26,
+    "comision_apertura_pct": 1.0,
+    "apetito_riesgo": "bajo",
+    "tiempo_aprobacion": "3-5 días hábiles",
+    "requisito_principal": "Ingresos comprobables"
+  },
+  {
+    "id": "santander",
+    "nombre": "Santander",
+    "tipo": "Banca tradicional",
+    "tasa_captacion": 4.8,
+    "tasa_credito": 29,
+    "comision_apertura_pct": 1.2,
+    "apetito_riesgo": "bajo",
+    "tiempo_aprobacion": "3-5 días hábiles",
+    "requisito_principal": "Buen historial en buró de crédito"
+  },
+  {
+    "id": "nu",
+    "nombre": "Nu",
+    "tipo": "Neobanco / Sofipo",
+    "tasa_captacion": 11.5,
+    "tasa_credito": 45,
+    "comision_apertura_pct": 0,
+    "apetito_riesgo": "medio",
+    "tiempo_aprobacion": "mismo día",
+    "requisito_principal": "Solo identificación oficial"
+  },
+  {
+    "id": "klar",
+    "nombre": "Klar",
+    "tipo": "Neobanco / Sofipo",
+    "tasa_captacion": 11.0,
+    "tasa_credito": 48,
+    "comision_apertura_pct": 0,
+    "apetito_riesgo": "medio",
+    "tiempo_aprobacion": "mismo día",
+    "requisito_principal": "Solo identificación oficial"
+  },
+  {
+    "id": "stori",
+    "nombre": "Stori",
+    "tipo": "Neobanco / Sofipo",
+    "tasa_captacion": 10.5,
+    "tasa_credito": 50,
+    "comision_apertura_pct": 0.5,
+    "apetito_riesgo": "medio",
+    "tiempo_aprobacion": "1-2 días",
+    "requisito_principal": "Historial crediticio limitado, aceptado"
+  },
+  {
+    "id": "azteca",
+    "nombre": "Banco Azteca",
+    "tipo": "Financiera de consumo",
+    "tasa_captacion": 6.0,
+    "tasa_credito": 80,
+    "comision_apertura_pct": 3.0,
+    "apetito_riesgo": "alto",
+    "tiempo_aprobacion": "mismo día",
+    "requisito_principal": "Sin historial crediticio, aceptado"
+  },
+  {
+    "id": "coppel",
+    "nombre": "Coppel",
+    "tipo": "Financiera de consumo",
+    "tasa_captacion": 5.5,
+    "tasa_credito": 90,
+    "comision_apertura_pct": 3.5,
+    "apetito_riesgo": "alto",
+    "tiempo_aprobacion": "mismo día",
+    "requisito_principal": "Sin historial crediticio, aceptado"
+  }
+]
